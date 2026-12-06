@@ -6,7 +6,7 @@
 >
 > - [v1.0.0 固定版本](https://github.com/Hansa-One/pytrio-alpha101-sft/tree/v1.0.0) · [训练代码](https://github.com/Hansa-One/pytrio-alpha101-sft/blob/v1.0.0/quant_tutorial/train_epoch.py) · [复现命令](start.md)。仓库本身就是完整案例，可独立复制运行。
 > - 一次 LoRA 监督微调：**18 次优化器更新，64,407 个输入 token，4,224 个监督目标**。训练后开发集采样 16 次，输入 3,640、生成 460 token。正式盲测每模型 144 次，基座和 LoRA 各输入 31,476 token，分别生成 4,552 和 2,848 token。未取得货币结算账单，不用 token 数冒充费用。
-> - 无需登录：[训练曲线 CSV](curves/training.csv) · [盲测汇总 CSV](curves/blind.csv) · [历史应用 CSV](curves/autumn.csv) · [数据出处与指纹](curves/source.json)。[原始 SwanLab 训练实验](https://swanlab.cn/@pescn/pocket_pivot/runs/g3djfcxq)需要项目读取权限，公共读者可直接使用本仓库的导出数据。
+> - [SwanLab 公开训练曲线](https://swanlab.cn/@pescn/pytrio-alpha101-sft/runs/wt6r2fb1) · [144 题盲测](https://swanlab.cn/@pescn/pytrio-alpha101-sft/runs/1j3508jm) · [三期回测](https://swanlab.cn/@pescn/pytrio-alpha101-sft/runs/8rlv8ffb)。这是原实验的指标镜像，保留原步号，不是重新训练或采样。需要原始时间戳与文件指纹时请查看[云端导出档案](curves/source.json)。
 
 ## 介绍
 

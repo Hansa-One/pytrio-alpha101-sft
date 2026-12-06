@@ -1,0 +1,29 @@
+{
+  "dataset": "alpha-intent-v1",
+  "manifest_sha256": "bc5e1ab414110f5deda415b858970127867ba0c71e7f1f5ba2cd40cf234d25ce",
+  "questions_sha256": "71c57d2871880760f7811c4be1adcfd6b5a46296a847fa37532ff137faa874b1",
+  "model": "Qwen/Qwen3.8-27B",
+  "checkpoint": "trio://run_7nsobjfbdwo3/sampler_weights/alpha-intent-g3djfcxq-s18",
+  "step": 18,
+  "tokenizer": {
+    "tokenizer_config.json": "207c03c41a06a9c3b0cc527d8a56115159c1eac6b59a4ffae85b646e773d074e",
+    "tokenizer.json": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+    "config.json": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+    "chat_template.jinja": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375"
+  },
+  "params": {
+    "seed": 17,
+    "temperature": 0.4,
+    "max_tokens": 384,
+    "stop": [
+      248046
+    ]
+  },
+  "enable_thinking": false,
+  "started_utc": "2026-12-05T09:55:01.978820+00:00",
+  "training_steps": 0,
+  "versions": {
+    "pytrio": "0.2.9",
+    "transformers": "5.25.1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "url": "https://swanlab.cn/@pescn/pocket_pivot/runs/mt5g7ymv",
+  "path": "pescn/pocket_pivot/mt5g7ymv",
+  "state": "FINISHED",
+  "verified_metrics": {
+    "blind/base_strict": 0.22916666666666666,
+    "blind/base_body": 0.8958333333333334,
+    "blind/lora_strict": 0.9652777777777778,
+    "blind/lora_body": 0.9652777777777778
+  }
+}

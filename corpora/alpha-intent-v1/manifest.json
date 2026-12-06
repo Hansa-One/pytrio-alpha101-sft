@@ -1,0 +1,45 @@
+{
+  "dataset": "alpha-intent-v1",
+  "model": "Qwen/Qwen3.8-27B",
+  "task": "single-turn expressible intent to strict alpha-style JSON",
+  "files": {
+    "train/messages.jsonl": {
+      "rows": 288,
+      "sha256": "6b5beed6022e1fb60bf51ee9bc2e51b4e6c5788d4a9574ebdbcfc4bd14d3ec94"
+    },
+    "blind/questions.jsonl": {
+      "rows": 144,
+      "sha256": "71c57d2871880760f7811c4be1adcfd6b5a46296a847fa37532ff137faa874b1"
+    },
+    "evaluator/keys.jsonl": {
+      "rows": 144,
+      "sha256": "3af26c8074e7bcc270a8c39c72fa2350ae3c558f4d449edc55c34a6a95e5c7c8"
+    }
+  },
+  "families": {
+    "train": 12,
+    "blind": 6
+  },
+  "operator_skeleton_overlap": 0,
+  "panels": [
+    4109,
+    7907
+  ],
+  "rtol": 1e-08,
+  "atol": 1e-10,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3"
+  },
+  "system_sha256": "fad7de0635787c684e3b2e6b606067dcb21861c3c01765c584593ff711293ab1",
+  "source_sha256": {
+    "corpus.py": "78f77ca9df3521190fc03b4f7d4390145eea0af4dc55274aa777e79ffb4d9447",
+    "factors.py": "9ae1ab12eb1d029c819fb43f78e44266f024d7c0532496235d55508d6271f475",
+    "semantic_exam.py": "40378f1ff9d5b8121b5fa4f314bc6b8ea059eb1cb7495549eb4000aeef4d223a"
+  },
+  "evaluation": {
+    "primary": "first untouched response, valid JSON and DSL, all values match on both panels",
+    "diagnostic": "same rule after removing at most one enclosing ```json newline fence",
+    "comparison": "base and LoRA, identical questions, prompt, native tokenizer/template, thinking disabled, seed 17, temperature 0.4, max_tokens 384, one completion, no retries or feedback"
+  }
+}

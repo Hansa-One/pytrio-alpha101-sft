@@ -1,0 +1,46 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "dataset": "alpha-intent-v1",
+  "train_sha256": "6b5beed6022e1fb60bf51ee9bc2e51b4e6c5788d4a9574ebdbcfc4bd14d3ec94",
+  "manifest_sha256": "bc5e1ab414110f5deda415b858970127867ba0c71e7f1f5ba2cd40cf234d25ce",
+  "epochs": 1,
+  "batch": 16,
+  "steps": 18,
+  "seed": 17,
+  "rank": 16,
+  "learning_rate": 0.0001,
+  "train_mlp": true,
+  "train_attn": true,
+  "train_unembed": false,
+  "clip": 1.0,
+  "adam": {
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "eps": 1e-08,
+    "weight_decay": 0
+  },
+  "loss": "cross_entropy: assistant JSON and EOS only",
+  "order": "frozen shuffled file order",
+  "input_tokens": 64407,
+  "supervised_tokens": 4224,
+  "tokenizer": {
+    "tokenizer_config.json": "207c03c41a06a9c3b0cc527d8a56115159c1eac6b59a4ffae85b646e773d074e",
+    "tokenizer.json": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+    "config.json": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+    "chat_template.jinja": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375"
+  },
+  "development": "alpha-period-binding-dev-1",
+  "dev_config_sha256": "8f102c12419b1459ce28470146b26eaa253f1fc3f96a18eb30fc1c458c4da612",
+  "dev_base_sha256": "d93233ea459ceb25296c53b6f7a49d1f86638c3fc2ee18a60957908e1c867975",
+  "code_sha256": "0bb6112b37ca28520300056be7aebc0194845abd9dfbaf769c45aed6401a078e",
+  "git_head": "d92a51906991c36a7bbb9e20cba225fe2e05e3f4",
+  "evaluation": "last step only; no blind access",
+  "python": "3.12.13",
+  "versions": {
+    "numpy": "2.5.5",
+    "transformers": "5.25.1",
+    "pytrio": "0.2.9",
+    "swanlab": "0.10.6"
+  },
+  "started_utc": "2026-12-05T05:57:19.907300+00:00"
+}

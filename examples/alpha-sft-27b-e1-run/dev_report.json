@@ -1,0 +1,95 @@
+{
+  "items": 16,
+  "base": {
+    "strict": 6,
+    "body": 14
+  },
+  "lora": {
+    "strict": 14,
+    "body": 14
+  },
+  "scores": {
+    "volume-inner2-outer2-w1": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "volume-inner2-outer2-w2": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "volume-inner2-outer4-w1": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "volume-inner2-outer4-w2": {
+      "strict": "wrong_values",
+      "single_json_fence": false,
+      "body": "wrong_values"
+    },
+    "volume-inner5-outer2-w1": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "volume-inner5-outer2-w2": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "volume-inner5-outer4-w1": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "volume-inner5-outer4-w2": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "amount-inner2-outer2-w1": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "amount-inner2-outer2-w2": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "amount-inner2-outer4-w1": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "amount-inner2-outer4-w2": {
+      "strict": "wrong_values",
+      "single_json_fence": false,
+      "body": "wrong_values"
+    },
+    "amount-inner5-outer2-w1": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "amount-inner5-outer2-w2": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "amount-inner5-outer4-w1": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    },
+    "amount-inner5-outer4-w2": {
+      "strict": "correct_values",
+      "single_json_fence": false,
+      "body": "correct_values"
+    }
+  },
+  "input_tokens": 3640,
+  "sampled_tokens": 460
+}

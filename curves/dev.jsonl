@@ -1,0 +1,6 @@
+{"run_id": "g3djfcxq", "metric_key": "dev/base_body", "step": 18, "value": 0.875, "timestamp_ms": 1796450399051}
+{"run_id": "g3djfcxq", "metric_key": "dev/base_strict", "step": 18, "value": 0.375, "timestamp_ms": 1796450399051}
+{"run_id": "g3djfcxq", "metric_key": "dev/input_tokens", "step": 18, "value": 3640.0, "timestamp_ms": 1796450399051}
+{"run_id": "g3djfcxq", "metric_key": "dev/lora_body", "step": 18, "value": 0.875, "timestamp_ms": 1796450399051}
+{"run_id": "g3djfcxq", "metric_key": "dev/lora_strict", "step": 18, "value": 0.875, "timestamp_ms": 1796450399051}
+{"run_id": "g3djfcxq", "metric_key": "dev/sampled_tokens", "step": 18, "value": 460.0, "timestamp_ms": 1796450399051}

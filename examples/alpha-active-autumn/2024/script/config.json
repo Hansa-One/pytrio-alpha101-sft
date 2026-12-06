@@ -1,0 +1,23 @@
+{
+  "feedback": [
+    "2024-09-01",
+    "2024-09-30"
+  ],
+  "judge": [
+    "2024-10-01",
+    "2024-11-30"
+  ],
+  "pool_size": 30,
+  "top_k": 5,
+  "cost_bps": 10.0,
+  "seed": 17,
+  "submission_protocol": "v2.2",
+  "budget": 6,
+  "manifest_sha256": "850a085cc857ac5bb4a8bda974e3fcab3ea149cd38c5b96e0032ee5f59eabe4a",
+  "python": "3.12.13",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "pyarrow": "26.0.1"
+  }
+}

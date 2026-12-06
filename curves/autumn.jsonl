@@ -1,0 +1,9 @@
+{"run_id": "brtrk7vp", "metric_key": "base/net_active", "step": 0, "value": -0.06147070728981008, "timestamp_ms": 1796494673787}
+{"run_id": "brtrk7vp", "metric_key": "lora/net_active", "step": 0, "value": 0.08556727626876381, "timestamp_ms": 1796494673787}
+{"run_id": "brtrk7vp", "metric_key": "script/net_active", "step": 0, "value": 0.16085670598207913, "timestamp_ms": 1796494673787}
+{"run_id": "brtrk7vp", "metric_key": "base/net_active", "step": 1, "value": 0.03237658696104939, "timestamp_ms": 1796494673787}
+{"run_id": "brtrk7vp", "metric_key": "lora/net_active", "step": 1, "value": -0.061386051483539705, "timestamp_ms": 1796494673787}
+{"run_id": "brtrk7vp", "metric_key": "script/net_active", "step": 1, "value": -0.12531574873690576, "timestamp_ms": 1796494673787}
+{"run_id": "brtrk7vp", "metric_key": "base/net_active", "step": 2, "value": 0.05553345023723444, "timestamp_ms": 1796494673787}
+{"run_id": "brtrk7vp", "metric_key": "lora/net_active", "step": 2, "value": 0.14298217542317082, "timestamp_ms": 1796494673787}
+{"run_id": "brtrk7vp", "metric_key": "script/net_active", "step": 2, "value": 0.14124479116199629, "timestamp_ms": 1796494673787}

@@ -1,0 +1,109 @@
+{
+  "years": {
+    "2022": {
+      "base": {
+        "status": "submitted_scored",
+        "expression": "rank(-1 * (close / ts_mean(close, 20) - 1) * (volume / ts_mean(volume, 20)))",
+        "attempts": 5,
+        "net_active": -0.06147070728981008,
+        "strategy_net": -0.14155679725433845,
+        "benchmark_net": -0.08008608996452837,
+        "periods": 6
+      },
+      "lora": {
+        "status": "submitted_scored",
+        "expression": "rank(delay(close,5)/close-1)*rank(volume/ts_mean(volume,20)-1)",
+        "attempts": 3,
+        "net_active": 0.08556727626876381,
+        "strategy_net": 0.005481186304235441,
+        "benchmark_net": -0.08008608996452837,
+        "periods": 6
+      },
+      "script": {
+        "status": "submitted_scored",
+        "expression": "rank((rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5)))) - rank(close / lag(close, 1))",
+        "attempts": 6,
+        "net_active": 0.16085670598207913,
+        "strategy_net": 0.08077061601755076,
+        "benchmark_net": -0.08008608996452837,
+        "periods": 6
+      }
+    },
+    "2023": {
+      "base": {
+        "status": "submitted_scored",
+        "expression": "rank(-1 * (close / delay(close, 10) - 1))",
+        "attempts": 5,
+        "net_active": 0.03237658696104939,
+        "strategy_net": -0.02027517668614054,
+        "benchmark_net": -0.05265176364718993,
+        "periods": 6
+      },
+      "lora": {
+        "status": "submitted_scored",
+        "expression": "rank(delay(close,10)/close-1)*rank(amount/ts_mean(amount,20)-1)",
+        "attempts": 3,
+        "net_active": -0.061386051483539705,
+        "strategy_net": -0.11403781513072964,
+        "benchmark_net": -0.05265176364718993,
+        "periods": 6
+      },
+      "script": {
+        "status": "submitted_scored",
+        "expression": "rank((rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5)))) - rank(close / lag(close, 5))",
+        "attempts": 6,
+        "net_active": -0.12531574873690576,
+        "strategy_net": -0.1779675123840957,
+        "benchmark_net": -0.05265176364718993,
+        "periods": 6
+      }
+    },
+    "2024": {
+      "base": {
+        "status": "submitted_scored",
+        "expression": "rank(-1 * (close / delay(close, 1) - 1) * (volume / ts_mean(volume, 5)))",
+        "attempts": 5,
+        "net_active": 0.05553345023723444,
+        "strategy_net": 0.08713167876879302,
+        "benchmark_net": 0.03159822853155858,
+        "periods": 6
+      },
+      "lora": {
+        "status": "submitted_scored",
+        "expression": "rank(delay(close,1)/close-1)*rank(amount/ts_mean(amount,20)-1)",
+        "attempts": 4,
+        "net_active": 0.14298217542317082,
+        "strategy_net": 0.1745804039547294,
+        "benchmark_net": 0.03159822853155858,
+        "periods": 6
+      },
+      "script": {
+        "status": "submitted_scored",
+        "expression": "mean((rank((rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5)))) - rank(close / lag(close, 1))), 2)",
+        "attempts": 6,
+        "net_active": 0.14124479116199629,
+        "strategy_net": 0.17284301969355487,
+        "benchmark_net": 0.03159822853155858,
+        "periods": 6
+      }
+    }
+  },
+  "summary": {
+    "base": {
+      "scorable": 3,
+      "positive": 2,
+      "equal_window_mean": 0.00881310996949125
+    },
+    "lora": {
+      "scorable": 3,
+      "positive": 2,
+      "equal_window_mean": 0.05572113340279831
+    },
+    "script": {
+      "scorable": 3,
+      "positive": 2,
+      "equal_window_mean": 0.058928582802389884
+    }
+  },
+  "new_training_steps": 0
+}

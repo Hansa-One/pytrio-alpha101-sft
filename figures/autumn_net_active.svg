@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="chart-title chart-desc" xml:lang="zh-CN">
+<title id="chart-title">秋季窗口：净超额收益并非年年占优</title>
+<desc id="chart-desc">三个独立秋季窗口的净超额收益，单位为百分点；零线表示与基准持平。2022：Base: -6.1471 个百分点，LoRA: +8.5567 个百分点，脚本基线: +16.0857 个百分点；2023：Base: +3.2377 个百分点，LoRA: -6.1386 个百分点，脚本基线: -12.5316 个百分点；2024：Base: +5.5533 个百分点，LoRA: +14.2982 个百分点，脚本基线: +14.1245 个百分点</desc>
+<metadata>[{&quot;path&quot;: &quot;examples/alpha-active-autumn/comparison.json&quot;, &quot;sha256&quot;: &quot;822e0d3735acac755b0414c247f5bbf1d028d274da17edbf55e1c0d454a680c3&quot;}]</metadata>
+<style>text{font-family:sans-serif;font-variant-numeric:tabular-nums}.tick{fill:#60717b;font-size:17px}.note{fill:#60717b;font-size:17px}</style>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" fill="#fffefa"><title></title></rect>
+<line x1="64.00" y1="40.00" x2="108.00" y2="40.00" stroke="#137e87" stroke-width="4" stroke-dasharray=""/>
+<text x="64.00" y="88.00" font-size="34" font-weight="700" fill="#22333d" text-anchor="start" class="">秋季窗口：净超额收益并非年年占优</text>
+<text x="64.00" y="126.00" font-size="19" font-weight="400" fill="#60717b" text-anchor="start" class="">按年并排比较 · net_active × 100 · 正负柱共用零基线</text>
+<rect x="114.00" y="168.00" width="20.00" height="14.00" fill="#7b8796"><title></title></rect>
+<text x="144.00" y="182.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="start" class="">Base</text>
+<rect x="210.00" y="168.00" width="20.00" height="14.00" fill="#137e87"><title></title></rect>
+<text x="240.00" y="182.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="start" class="">LoRA</text>
+<rect x="306.00" y="168.00" width="20.00" height="14.00" fill="#a56b25"><title></title></rect>
+<text x="336.00" y="182.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="start" class="">脚本基线</text>
+<text x="114.00" y="228.00" font-size="17" font-weight="400" fill="#60717b" text-anchor="start" class="">净超额收益（百分点）</text>
+<line x1="114.00" y1="608.00" x2="1100.00" y2="608.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="614.00" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">-20</text>
+<line x1="114.00" y1="519.00" x2="1100.00" y2="519.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="525.00" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">-10</text>
+<line x1="114.00" y1="430.00" x2="1100.00" y2="430.00" stroke="#22333d" stroke-width="1.5" stroke-dasharray=""/>
+<text x="96.00" y="436.00" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0</text>
+<line x1="114.00" y1="341.00" x2="1100.00" y2="341.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="347.00" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">+10</text>
+<line x1="114.00" y1="252.00" x2="1100.00" y2="252.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="258.00" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">+20</text>
+<rect x="157.33" y="430.00" width="68.00" height="54.71" fill="#7b8796"><title>2022 · Base: -6.1471 个百分点</title></rect>
+<text x="191.33" y="511.71" font-size="19" font-weight="600" fill="#22333d" text-anchor="middle" class="">-6.15</text>
+<rect x="244.33" y="353.85" width="68.00" height="76.15" fill="#137e87"><title>2022 · LoRA: +8.5567 个百分点</title></rect>
+<text x="278.33" y="339.85" font-size="19" font-weight="600" fill="#22333d" text-anchor="middle" class="">+8.56</text>
+<rect x="331.33" y="286.84" width="68.00" height="143.16" fill="#a56b25"><title>2022 · 脚本基线: +16.0857 个百分点</title></rect>
+<text x="365.33" y="272.84" font-size="19" font-weight="600" fill="#22333d" text-anchor="middle" class="">+16.09</text>
+<text x="278.33" y="646.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="middle" class="">2022 秋季</text>
+<rect x="486.00" y="401.18" width="68.00" height="28.82" fill="#7b8796"><title>2023 · Base: +3.2377 个百分点</title></rect>
+<text x="520.00" y="387.18" font-size="19" font-weight="600" fill="#22333d" text-anchor="middle" class="">+3.24</text>
+<rect x="573.00" y="430.00" width="68.00" height="54.63" fill="#137e87"><title>2023 · LoRA: -6.1386 个百分点</title></rect>
+<text x="607.00" y="511.63" font-size="19" font-weight="600" fill="#22333d" text-anchor="middle" class="">-6.14</text>
+<rect x="660.00" y="430.00" width="68.00" height="111.53" fill="#a56b25"><title>2023 · 脚本基线: -12.5316 个百分点</title></rect>
+<text x="694.00" y="568.53" font-size="19" font-weight="600" fill="#22333d" text-anchor="middle" class="">-12.53</text>
+<text x="607.00" y="646.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="middle" class="">2023 秋季</text>
+<rect x="814.67" y="380.58" width="68.00" height="49.42" fill="#7b8796"><title>2024 · Base: +5.5533 个百分点</title></rect>
+<text x="848.67" y="366.58" font-size="19" font-weight="600" fill="#22333d" text-anchor="middle" class="">+5.55</text>
+<rect x="901.67" y="302.75" width="68.00" height="127.25" fill="#137e87"><title>2024 · LoRA: +14.2982 个百分点</title></rect>
+<text x="935.67" y="288.75" font-size="19" font-weight="600" fill="#22333d" text-anchor="middle" class="">+14.30</text>
+<rect x="988.67" y="304.29" width="68.00" height="125.71" fill="#a56b25"><title>2024 · 脚本基线: +14.1245 个百分点</title></rect>
+<text x="1022.67" y="290.29" font-size="19" font-weight="600" fill="#22333d" text-anchor="middle" class="">+14.12</text>
+<text x="935.67" y="646.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="middle" class="">2024 秋季</text>
+<line x1="64.00" y1="682.00" x2="1136.00" y2="682.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="64.00" y="714.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="start" class="">net_active = strategy_net − benchmark_net；1 个百分点对应原始值 0.01。</text>
+<text x="64.00" y="744.00" font-size="17" font-weight="400" fill="#60717b" text-anchor="start" class="">各柱是对应秋季窗口的净超额，不是全年收益或年化收益；三个窗口不构成统计显著性结论。</text>
+<text x="64.00" y="774.00" font-size="14" font-weight="400" fill="#60717b" text-anchor="start" class="">来源：examples/alpha-active-autumn/comparison.json</text>
+</svg>

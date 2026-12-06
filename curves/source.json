@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "exported_at_utc": "2026-12-06T03:18:24.567556+00:00",
+  "exporter": "export_curves.py",
+  "exporter_sha256": "f21cb7a877e41b0d3613c9ae28db13716d16415179b26bd6a5491da97651911d",
+  "sdk": {
+    "package": "swanlab",
+    "version": "0.10.6"
+  },
+  "authentication": "SWANLAB_API_KEY supplied only through the process environment; credential not retained",
+  "operations": "Read-only run lookup and full-resolution numeric scalar retrieval; no model calls, training, or cloud writes",
+  "raw_point_schema": {
+    "run_id": "public SwanLab run identifier",
+    "metric_key": "original scalar key",
+    "step": "original integer cloud step",
+    "value": "original finite numeric cloud value",
+    "timestamp_ms": "original Unix timestamp in milliseconds (UTC)"
+  },
+  "csv_schema": "Wide format: step, then original metric keys; autumn additionally has year. No smoothing, interpolation, rounding, or normalization.",
+  "hash_algorithm": "SHA-256 over exact UTF-8 file bytes; source.json excludes itself to avoid a circular hash",
+  "datasets": {
+    "training": {
+      "provider": "SwanLab cloud API",
+      "run_id": "g3djfcxq",
+      "run_path": "pescn/pocket_pivot/g3djfcxq",
+      "run_url": "https://swanlab.cn/@pescn/pocket_pivot/runs/g3djfcxq",
+      "retrieval_started_utc": "2026-12-06T03:18:21.758706+00:00",
+      "retrieval_finished_utc": "2026-12-06T03:18:22.602636+00:00",
+      "method": "swanlab.Api.run(path).metrics",
+      "query": {
+        "keys": [
+          "train/loss",
+          "train/supervised_tokens",
+          "train/input_tokens",
+          "train/update",
+          "time/step_seconds",
+          "forward/loss_sum",
+          "forward/loss_mean",
+          "forward/token_count",
+          "optimizer/grad_norm",
+          "optimizer/clip_scale",
+          "optimizer/learning_rate"
+        ],
+        "all": true,
+        "ignore_timestamp": false,
+        "x_axis": "step",
+        "range_query": null
+      },
+      "filter": {
+        "metric_type": "SCALAR",
+        "metric_keys": [
+          "train/loss",
+          "train/supervised_tokens",
+          "train/input_tokens",
+          "train/update",
+          "time/step_seconds",
+          "forward/loss_sum",
+          "forward/loss_mean",
+          "forward/token_count",
+          "optimizer/grad_norm",
+          "optimizer/clip_scale",
+          "optimizer/learning_rate"
+        ],
+        "expected_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "sampling": "none; full-resolution cloud CSV retrieved by the SDK",
+      "timestamp_source": "original cloud point timestamp, Unix milliseconds; no local timestamps substituted",
+      "point_count": 198,
+      "points_per_metric": {
+        "train/loss": 18,
+        "train/supervised_tokens": 18,
+        "train/input_tokens": 18,
+        "train/update": 18,
+        "time/step_seconds": 18,
+        "forward/loss_sum": 18,
+        "forward/loss_mean": 18,
+        "forward/token_count": 18,
+        "optimizer/grad_norm": 18,
+        "optimizer/clip_scale": 18,
+        "optimizer/learning_rate": 18
+      },
+      "units": {
+        "train/loss": "nats per supervised target token",
+        "train/supervised_tokens": "tokens per update",
+        "train/input_tokens": "tokens per update",
+        "train/update": "optimizer updates (count)",
+        "time/step_seconds": "seconds per update",
+        "forward/loss_sum": "nats (summed target negative log likelihood)",
+        "forward/loss_mean": "nats per supervised target token",
+        "forward/token_count": "tokens per update",
+        "optimizer/grad_norm": "L2 gradient norm (model-dependent units)",
+        "optimizer/clip_scale": "dimensionless multiplier",
+        "optimizer/learning_rate": "learning-rate coefficient"
+      },
+      "validation": {
+        "status": "passed",
+        "compared_points": 198,
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance": 1e-12,
+        "maximum_absolute_error": 1.7763568394002505e-15,
+        "local_reference_role": "validation only; exported values and point timestamps are from the cloud",
+        "reference_file": "examples/alpha-sft-27b-e1-run/steps.jsonl",
+        "reference_sha256": "60d411df170abc675b20e4093cacfa1a3432253fd47f90bdfbf461bd9ea829a2"
+      },
+      "interpretation": "Different minibatches per update; training loss is not a generalization score",
+      "files": {
+        "training.jsonl": {
+          "sha256": "fc3086103d521ba870e6081f27575deaddf374c03214f66a6440e8c8076e7cda",
+          "rows": 198,
+          "schema": "raw_point_schema"
+        },
+        "training.csv": {
+          "sha256": "6066a24bfcf83894dd22ac4516642fca7605ef51423b8ae8124634b79cf00352",
+          "rows": 18,
+          "columns": [
+            "step",
+            "train/loss",
+            "train/supervised_tokens",
+            "train/input_tokens",
+            "train/update",
+            "time/step_seconds",
+            "forward/loss_sum",
+            "forward/loss_mean",
+            "forward/token_count",
+            "optimizer/grad_norm",
+            "optimizer/clip_scale",
+            "optimizer/learning_rate"
+          ]
+        }
+      }
+    },
+    "dev": {
+      "provider": "SwanLab cloud API",
+      "run_id": "g3djfcxq",
+      "run_path": "pescn/pocket_pivot/g3djfcxq",
+      "run_url": "https://swanlab.cn/@pescn/pocket_pivot/runs/g3djfcxq",
+      "retrieval_started_utc": "2026-12-06T03:18:22.603678+00:00",
+      "retrieval_finished_utc": "2026-12-06T03:18:23.340310+00:00",
+      "method": "swanlab.Api.run(path).metrics",
+      "query": {
+        "keys": [
+          "dev/base_body",
+          "dev/base_strict",
+          "dev/input_tokens",
+          "dev/lora_body",
+          "dev/lora_strict",
+          "dev/sampled_tokens"
+        ],
+        "all": true,
+        "ignore_timestamp": false,
+        "x_axis": "step",
+        "range_query": null
+      },
+      "filter": {
+        "metric_type": "SCALAR",
+        "metric_keys": [
+          "dev/base_body",
+          "dev/base_strict",
+          "dev/input_tokens",
+          "dev/lora_body",
+          "dev/lora_strict",
+          "dev/sampled_tokens"
+        ],
+        "expected_steps": [
+          18
+        ]
+      },
+      "sampling": "none; full-resolution cloud CSV retrieved by the SDK",
+      "timestamp_source": "original cloud point timestamp, Unix milliseconds; no local timestamps substituted",
+      "point_count": 6,
+      "points_per_metric": {
+        "dev/base_body": 1,
+        "dev/base_strict": 1,
+        "dev/input_tokens": 1,
+        "dev/lora_body": 1,
+        "dev/lora_strict": 1,
+        "dev/sampled_tokens": 1
+      },
+      "units": {
+        "dev/base_body": "fraction of items (0 to 1)",
+        "dev/base_strict": "fraction of items (0 to 1)",
+        "dev/input_tokens": "tokens (aggregate development evaluation)",
+        "dev/lora_body": "fraction of items (0 to 1)",
+        "dev/lora_strict": "fraction of items (0 to 1)",
+        "dev/sampled_tokens": "tokens (aggregate development evaluation)"
+      },
+      "validation": {
+        "status": "passed",
+        "compared_points": 6,
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance": 1e-12,
+        "maximum_absolute_error": 0.0,
+        "local_reference_role": "validation only; exported values and point timestamps are from the cloud",
+        "reference_file": "examples/alpha-sft-27b-e1-run/dev_report.json",
+        "reference_sha256": "29eec4b60b5589b376c90950133de0326f1a2eb1a37299fdb4c10a6ea963b4a9"
+      },
+      "interpretation": "One aggregate development evaluation at optimizer update 18",
+      "files": {
+        "dev.jsonl": {
+          "sha256": "377c5f6d81f897c07ee88eb4d81cb4ad96b71ba6a0b9d809d3a9a33c9e3fa7e1",
+          "rows": 6,
+          "schema": "raw_point_schema"
+        },
+        "dev.csv": {
+          "sha256": "bdc525998fa3251b03019b71708fb2536e38e53d46d1c91cc46ea28503241fda",
+          "rows": 1,
+          "columns": [
+            "step",
+            "dev/base_body",
+            "dev/base_strict",
+            "dev/input_tokens",
+            "dev/lora_body",
+            "dev/lora_strict",
+            "dev/sampled_tokens"
+          ]
+        }
+      }
+    },
+    "blind": {
+      "provider": "SwanLab cloud API",
+      "run_id": "mt5g7ymv",
+      "run_path": "pescn/pocket_pivot/mt5g7ymv",
+      "run_url": "https://swanlab.cn/@pescn/pocket_pivot/runs/mt5g7ymv",
+      "retrieval_started_utc": "2026-12-06T03:18:23.340779+00:00",
+      "retrieval_finished_utc": "2026-12-06T03:18:23.999465+00:00",
+      "method": "swanlab.Api.run(path).metrics",
+      "query": {
+        "keys": [
+          "blind/base_body",
+          "blind/base_strict",
+          "blind/lora_body",
+          "blind/lora_strict"
+        ],
+        "all": true,
+        "ignore_timestamp": false,
+        "x_axis": "step",
+        "range_query": null
+      },
+      "filter": {
+        "metric_type": "SCALAR",
+        "metric_keys": [
+          "blind/base_body",
+          "blind/base_strict",
+          "blind/lora_body",
+          "blind/lora_strict"
+        ],
+        "expected_steps": [
+          0
+        ]
+      },
+      "sampling": "none; full-resolution cloud CSV retrieved by the SDK",
+      "timestamp_source": "original cloud point timestamp, Unix milliseconds; no local timestamps substituted",
+      "point_count": 4,
+      "points_per_metric": {
+        "blind/base_body": 1,
+        "blind/base_strict": 1,
+        "blind/lora_body": 1,
+        "blind/lora_strict": 1
+      },
+      "units": {
+        "blind/base_body": "fraction of items (0 to 1)",
+        "blind/base_strict": "fraction of items (0 to 1)",
+        "blind/lora_body": "fraction of items (0 to 1)",
+        "blind/lora_strict": "fraction of items (0 to 1)"
+      },
+      "validation": {
+        "status": "passed",
+        "compared_points": 4,
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance": 1e-12,
+        "maximum_absolute_error": 2.7755575615628914e-17,
+        "local_reference_role": "validation only; exported values and point timestamps are from the cloud",
+        "reference_file": "examples/blind-27b-base-e1/swanlab.json",
+        "reference_sha256": "8bb5ef966053ae8aa7533cf130a2e1154519d3cb65886123d6c6909d820a784d"
+      },
+      "interpretation": "One frozen aggregate blind evaluation; step 0 is an upload index, not a training update",
+      "files": {
+        "blind.jsonl": {
+          "sha256": "5b23e255ee8d5a0ed87881b829a18042fcf02deaad08ece971caf094f398427b",
+          "rows": 4,
+          "schema": "raw_point_schema"
+        },
+        "blind.csv": {
+          "sha256": "477e559fe1694d47654e821ff51eae1354eb2826c78ae9178c23b8bdf02cad52",
+          "rows": 1,
+          "columns": [
+            "step",
+            "blind/base_body",
+            "blind/base_strict",
+            "blind/lora_body",
+            "blind/lora_strict"
+          ]
+        }
+      }
+    },
+    "autumn": {
+      "provider": "SwanLab cloud API",
+      "run_id": "brtrk7vp",
+      "run_path": "pescn/pocket_pivot/brtrk7vp",
+      "run_url": "https://swanlab.cn/@pescn/pocket_pivot/runs/brtrk7vp",
+      "retrieval_started_utc": "2026-12-06T03:18:23.999924+00:00",
+      "retrieval_finished_utc": "2026-12-06T03:18:24.566941+00:00",
+      "method": "swanlab.Api.run(path).metrics",
+      "query": {
+        "keys": [
+          "base/net_active",
+          "lora/net_active",
+          "script/net_active"
+        ],
+        "all": true,
+        "ignore_timestamp": false,
+        "x_axis": "step",
+        "range_query": null
+      },
+      "filter": {
+        "metric_type": "SCALAR",
+        "metric_keys": [
+          "base/net_active",
+          "lora/net_active",
+          "script/net_active"
+        ],
+        "expected_steps": [
+          0,
+          1,
+          2
+        ]
+      },
+      "sampling": "none; full-resolution cloud CSV retrieved by the SDK",
+      "timestamp_source": "original cloud point timestamp, Unix milliseconds; no local timestamps substituted",
+      "point_count": 9,
+      "points_per_metric": {
+        "base/net_active": 3,
+        "lora/net_active": 3,
+        "script/net_active": 3
+      },
+      "units": {
+        "base/net_active": "fractional net return difference (strategy minus benchmark); multiply by 100 for percentage points",
+        "lora/net_active": "fractional net return difference (strategy minus benchmark); multiply by 100 for percentage points",
+        "script/net_active": "fractional net return difference (strategy minus benchmark); multiply by 100 for percentage points"
+      },
+      "validation": {
+        "status": "passed",
+        "compared_points": 9,
+        "relative_tolerance": 1e-09,
+        "absolute_tolerance": 1e-12,
+        "maximum_absolute_error": 0.0,
+        "local_reference_role": "validation only; exported values and point timestamps are from the cloud",
+        "reference_file": "examples/alpha-active-autumn/comparison.json",
+        "reference_sha256": "822e0d3735acac755b0414c247f5bbf1d028d274da17edbf55e1c0d454a680c3"
+      },
+      "step_semantics": {
+        "0": "2022",
+        "1": "2023",
+        "2": "2024"
+      },
+      "interpretation": "Three independent autumn windows, not a cumulative portfolio or training curve",
+      "files": {
+        "autumn.jsonl": {
+          "sha256": "8b1565a2ef6b021317fb71c13b3d4241101fa39685b9d8f9214249aa7e1a9b6d",
+          "rows": 9,
+          "schema": "raw_point_schema"
+        },
+        "autumn.csv": {
+          "sha256": "fdc840ec7d27a7ed6274f2245a8c8067f33efff1aee071bdcfa21ad25a0056d5",
+          "rows": 3,
+          "columns": [
+            "step",
+            "year",
+            "base/net_active",
+            "lora/net_active",
+            "script/net_active"
+          ]
+        }
+      }
+    }
+  }
+}

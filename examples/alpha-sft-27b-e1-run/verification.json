@@ -1,0 +1,32 @@
+{
+  "run": {
+    "path": "pescn/pocket_pivot/g3djfcxq",
+    "url": "https://swanlab.cn/@pescn/pocket_pivot/runs/g3djfcxq",
+    "id": "g3djfcxq",
+    "project": "pocket_pivot"
+  },
+  "state": "FINISHED",
+  "verified_steps": 18,
+  "verified_train_rows": 288,
+  "training_tokens": 64407,
+  "supervised_targets": 4224,
+  "dev_transitions": {
+    "strict": {
+      "invalid_format -> correct_values": 10,
+      "correct_values -> wrong_values": 2,
+      "correct_values -> correct_values": 4
+    },
+    "body": {
+      "wrong_values -> correct_values": 2,
+      "correct_values -> correct_values": 12,
+      "correct_values -> wrong_values": 2
+    }
+  },
+  "dev_tokens": {
+    "input_tokens": 3640,
+    "sampled_tokens": 460
+  },
+  "actual_charge": null,
+  "reason": "no account invoice queried",
+  "blind_evaluated": false
+}

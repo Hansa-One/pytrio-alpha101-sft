@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="chart-title chart-desc" xml:lang="zh-CN">
+<title id="chart-title">配对盲测：格式与语义分开看</title>
+<desc id="chart-desc">同一批冻结盲测题；每根柱为回答正确的题数。Base：总计 144 题，严格正确 33，仅去除代码围栏后正确 129；LoRA：总计 144 题，严格正确 139，仅去除代码围栏后正确 139</desc>
+<metadata>[{&quot;path&quot;: &quot;examples/blind-27b-base-e1/report.json&quot;, &quot;sha256&quot;: &quot;a4d6f3390731270d09ecb62b9aa4cde90ee66e36d1fc46e18e471a76dbbdc937&quot;}]</metadata>
+<style>text{font-family:sans-serif;font-variant-numeric:tabular-nums}.tick{fill:#60717b;font-size:17px}.note{fill:#60717b;font-size:17px}</style>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" fill="#fffefa"><title></title></rect>
+<line x1="64.00" y1="40.00" x2="108.00" y2="40.00" stroke="#137e87" stroke-width="4" stroke-dasharray=""/>
+<text x="64.00" y="88.00" font-size="34" font-weight="700" fill="#22333d" text-anchor="start" class="">配对盲测：格式与语义分开看</text>
+<text x="64.00" y="126.00" font-size="19" font-weight="400" fill="#60717b" text-anchor="start" class="">同一批冻结盲测题 · 每模型 144 题 · 同时展示正确数与比例</text>
+<rect x="114.00" y="168.00" width="20.00" height="14.00" fill="#137e87"><title></title></rect>
+<text x="144.00" y="182.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="start" class="">严格口径</text>
+<rect x="242.00" y="168.00" width="20.00" height="14.00" fill="#a56b25"><title></title></rect>
+<text x="272.00" y="182.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="start" class="">仅去除代码围栏</text>
+<text x="114.00" y="228.00" font-size="17" font-weight="400" fill="#60717b" text-anchor="start" class="">正确回答数（题）</text>
+<line x1="114.00" y1="608.00" x2="1100.00" y2="608.00" stroke="#22333d" stroke-width="1.5" stroke-dasharray=""/>
+<text x="96.00" y="614.00" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0</text>
+<line x1="114.00" y1="489.33" x2="1100.00" y2="489.33" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="495.33" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">50</text>
+<line x1="114.00" y1="370.67" x2="1100.00" y2="370.67" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="376.67" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">100</text>
+<line x1="114.00" y1="252.00" x2="1100.00" y2="252.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="258.00" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">150</text>
+<rect x="236.50" y="529.68" width="108.00" height="78.32" fill="#137e87"><title>Base · 严格口径: 33/144 (22.9%)</title></rect>
+<text x="290.50" y="514.68" font-size="22" font-weight="600" fill="#22333d" text-anchor="middle" class="">33 / 144</text>
+<text x="290.50" y="558.68" font-size="18" font-weight="600" fill="#fffefa" text-anchor="middle" class="">22.9%</text>
+<rect x="376.50" y="301.84" width="108.00" height="306.16" fill="#a56b25"><title>Base · 仅去除代码围栏: 129/144 (89.6%)</title></rect>
+<text x="430.50" y="286.84" font-size="22" font-weight="600" fill="#22333d" text-anchor="middle" class="">129 / 144</text>
+<text x="430.50" y="330.84" font-size="18" font-weight="600" fill="#fffefa" text-anchor="middle" class="">89.6%</text>
+<text x="360.50" y="646.00" font-size="23" font-weight="600" fill="#22333d" text-anchor="middle" class="">Base</text>
+<rect x="729.50" y="278.11" width="108.00" height="329.89" fill="#137e87"><title>LoRA · 严格口径: 139/144 (96.5%)</title></rect>
+<text x="783.50" y="263.11" font-size="22" font-weight="600" fill="#22333d" text-anchor="middle" class="">139 / 144</text>
+<text x="783.50" y="307.11" font-size="18" font-weight="600" fill="#fffefa" text-anchor="middle" class="">96.5%</text>
+<rect x="869.50" y="278.11" width="108.00" height="329.89" fill="#a56b25"><title>LoRA · 仅去除代码围栏: 139/144 (96.5%)</title></rect>
+<text x="923.50" y="263.11" font-size="22" font-weight="600" fill="#22333d" text-anchor="middle" class="">139 / 144</text>
+<text x="923.50" y="307.11" font-size="18" font-weight="600" fill="#fffefa" text-anchor="middle" class="">96.5%</text>
+<text x="853.50" y="646.00" font-size="23" font-weight="600" fill="#22333d" text-anchor="middle" class="">LoRA</text>
+<line x1="64.00" y1="682.00" x2="1136.00" y2="682.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="64.00" y="714.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="start" class="">严格口径检查原始输出；正文口径只去除外围代码围栏，再按相同 DSL 规则评分。</text>
+<text x="64.00" y="744.00" font-size="17" font-weight="400" fill="#60717b" text-anchor="start" class="">没有修复表达式、补写答案或增加采样；正文正确不等于原始输出格式合格。</text>
+<text x="64.00" y="774.00" font-size="14" font-weight="400" fill="#60717b" text-anchor="start" class="">来源：examples/blind-27b-base-e1/report.json</text>
+</svg>

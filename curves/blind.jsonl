@@ -1,0 +1,4 @@
+{"run_id": "mt5g7ymv", "metric_key": "blind/base_body", "step": 0, "value": 0.8958333333333334, "timestamp_ms": 1796464614195}
+{"run_id": "mt5g7ymv", "metric_key": "blind/base_strict", "step": 0, "value": 0.22916666666666663, "timestamp_ms": 1796464614195}
+{"run_id": "mt5g7ymv", "metric_key": "blind/lora_body", "step": 0, "value": 0.9652777777777778, "timestamp_ms": 1796464614195}
+{"run_id": "mt5g7ymv", "metric_key": "blind/lora_strict", "step": 0, "value": 0.9652777777777778, "timestamp_ms": 1796464614195}

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="chart-title chart-desc" xml:lang="zh-CN">
+<title id="chart-title">云端训练损失：完整 step 轨迹</title>
+<desc id="chart-desc">云端 SwanLab 的 18 个训练 step，纵轴为以 10 为底的对数刻度。数据为原始批次训练损失 train/loss，不是验证损失；未平滑，未插值。step 1: 0.61204873；step 2: 0.096432689；step 3: 0.03486836；step 4: 0.0055870643；step 5: 0.0061730654；step 6: 0.0033046132；step 7: 0.0002310501；step 8: 0.00029627745；step 9: 0.00015746846；step 10: 9.9717525e-05；step 11: 0.0021014273；step 12: 3.1661987e-05；step 13: 0.0058362494；step 14: 0.017778803；step 15: 0.00029618171；step 16: 0.0013198937；step 17: 6.1745251e-05；step 18: 6.0738795e-05</desc>
+<metadata>[{&quot;path&quot;: &quot;curves/training.csv&quot;, &quot;sha256&quot;: &quot;6066a24bfcf83894dd22ac4516642fca7605ef51423b8ae8124634b79cf00352&quot;}, {&quot;path&quot;: &quot;curves/source.json&quot;, &quot;sha256&quot;: &quot;136e93d67419e5391c1b0c29cb170033bd0876d1413305afb8982f3af93b05f2&quot;}]</metadata>
+<style>text{font-family:sans-serif;font-variant-numeric:tabular-nums}.tick{fill:#60717b;font-size:17px}.note{fill:#60717b;font-size:17px}</style>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" fill="#fffefa"><title></title></rect>
+<line x1="64.00" y1="40.00" x2="108.00" y2="40.00" stroke="#137e87" stroke-width="4" stroke-dasharray=""/>
+<text x="64.00" y="88.00" font-size="34" font-weight="700" fill="#22333d" text-anchor="start" class="">云端训练损失：完整 step 轨迹</text>
+<text x="64.00" y="126.00" font-size="19" font-weight="400" fill="#60717b" text-anchor="start" class="">SwanLab 归档 · 18 个 step · 原始 batch loss · 对数纵轴</text>
+<rect x="114.00" y="168.00" width="20.00" height="14.00" fill="#137e87"><title></title></rect>
+<text x="144.00" y="182.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="start" class="">原始 train/loss（未平滑）</text>
+<text x="1100.00" y="182.00" font-size="19" font-weight="600" fill="#22333d" text-anchor="end" class="">首步 0.612  →  末步 6.074e-05</text>
+<text x="114.00" y="228.00" font-size="17" font-weight="400" fill="#60717b" text-anchor="start" class="">原始批次训练损失（log₁₀ 刻度）</text>
+<line x1="114.00" y1="594.89" x2="1100.00" y2="594.89" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="600.89" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">2e-05</text>
+<line x1="114.00" y1="566.88" x2="1100.00" y2="566.88" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="572.88" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">5e-05</text>
+<line x1="114.00" y1="545.69" x2="1100.00" y2="545.69" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="551.69" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.0001</text>
+<line x1="114.00" y1="524.50" x2="1100.00" y2="524.50" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="530.50" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.0002</text>
+<line x1="114.00" y1="496.49" x2="1100.00" y2="496.49" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="502.49" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.0005</text>
+<line x1="114.00" y1="475.31" x2="1100.00" y2="475.31" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="481.31" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.001</text>
+<line x1="114.00" y1="454.12" x2="1100.00" y2="454.12" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="460.12" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.002</text>
+<line x1="114.00" y1="426.11" x2="1100.00" y2="426.11" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="432.11" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.005</text>
+<line x1="114.00" y1="404.92" x2="1100.00" y2="404.92" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="410.92" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.01</text>
+<line x1="114.00" y1="383.73" x2="1100.00" y2="383.73" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="389.73" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.02</text>
+<line x1="114.00" y1="355.72" x2="1100.00" y2="355.72" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="361.72" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.05</text>
+<line x1="114.00" y1="334.53" x2="1100.00" y2="334.53" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="340.53" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.1</text>
+<line x1="114.00" y1="313.34" x2="1100.00" y2="313.34" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="319.34" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.2</text>
+<line x1="114.00" y1="285.33" x2="1100.00" y2="285.33" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="291.33" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">0.5</text>
+<line x1="114.00" y1="264.15" x2="1100.00" y2="264.15" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="96.00" y="270.15" font-size="17" font-weight="400" fill="#22333d" text-anchor="end" class="tick">1</text>
+<line x1="114.00" y1="608.00" x2="1100.00" y2="608.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<line x1="114.00" y1="608.00" x2="114.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="114.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">1</text>
+<line x1="172.00" y1="608.00" x2="172.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="172.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">2</text>
+<line x1="230.00" y1="608.00" x2="230.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="230.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">3</text>
+<line x1="288.00" y1="608.00" x2="288.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="288.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">4</text>
+<line x1="346.00" y1="608.00" x2="346.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="346.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">5</text>
+<line x1="404.00" y1="608.00" x2="404.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="404.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">6</text>
+<line x1="462.00" y1="608.00" x2="462.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="462.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">7</text>
+<line x1="520.00" y1="608.00" x2="520.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="520.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">8</text>
+<line x1="578.00" y1="608.00" x2="578.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="578.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">9</text>
+<line x1="636.00" y1="608.00" x2="636.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="636.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">10</text>
+<line x1="694.00" y1="608.00" x2="694.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="694.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">11</text>
+<line x1="752.00" y1="608.00" x2="752.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="752.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">12</text>
+<line x1="810.00" y1="608.00" x2="810.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="810.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">13</text>
+<line x1="868.00" y1="608.00" x2="868.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="868.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">14</text>
+<line x1="926.00" y1="608.00" x2="926.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="926.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">15</text>
+<line x1="984.00" y1="608.00" x2="984.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="984.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">16</text>
+<line x1="1042.00" y1="608.00" x2="1042.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="1042.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">17</text>
+<line x1="1100.00" y1="608.00" x2="1100.00" y2="614.00" stroke="#60717b" stroke-width="1" stroke-dasharray=""/>
+<text x="1100.00" y="638.00" font-size="16" font-weight="400" fill="#22333d" text-anchor="middle" class="tick">18</text>
+<text x="1100.00" y="666.00" font-size="17" font-weight="400" fill="#60717b" text-anchor="end" class="">训练 step</text>
+<polyline points="114.00,279.15 172.00,335.64 230.00,366.74 288.00,422.71 346.00,419.66 404.00,438.77 462.00,520.09 520.00,512.49 578.00,531.81 636.00,545.78 694.00,452.60 752.00,580.85 810.00,421.38 868.00,387.33 926.00,512.50 984.00,466.82 1042.00,560.43 1100.00,560.93" fill="none" stroke="#137e87" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="114.00" cy="279.15" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 1 · train/loss 0.61204873</title></circle>
+<circle cx="172.00" cy="335.64" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 2 · train/loss 0.096432689</title></circle>
+<circle cx="230.00" cy="366.74" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 3 · train/loss 0.03486836</title></circle>
+<circle cx="288.00" cy="422.71" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 4 · train/loss 0.0055870643</title></circle>
+<circle cx="346.00" cy="419.66" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 5 · train/loss 0.0061730654</title></circle>
+<circle cx="404.00" cy="438.77" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 6 · train/loss 0.0033046132</title></circle>
+<circle cx="462.00" cy="520.09" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 7 · train/loss 0.0002310501</title></circle>
+<circle cx="520.00" cy="512.49" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 8 · train/loss 0.00029627745</title></circle>
+<circle cx="578.00" cy="531.81" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 9 · train/loss 0.00015746846</title></circle>
+<circle cx="636.00" cy="545.78" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 10 · train/loss 9.9717525e-05</title></circle>
+<circle cx="694.00" cy="452.60" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 11 · train/loss 0.0021014273</title></circle>
+<circle cx="752.00" cy="580.85" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 12 · train/loss 3.1661987e-05</title></circle>
+<circle cx="810.00" cy="421.38" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 13 · train/loss 0.0058362494</title></circle>
+<circle cx="868.00" cy="387.33" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 14 · train/loss 0.017778803</title></circle>
+<circle cx="926.00" cy="512.50" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 15 · train/loss 0.00029618171</title></circle>
+<circle cx="984.00" cy="466.82" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 16 · train/loss 0.0013198937</title></circle>
+<circle cx="1042.00" cy="560.43" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 17 · train/loss 6.1745251e-05</title></circle>
+<circle cx="1100.00" cy="560.93" r="4.5" fill="#137e87" stroke="#fffefa" stroke-width="1.5"><title>step 18 · train/loss 6.0738795e-05</title></circle>
+<line x1="64.00" y1="682.00" x2="1136.00" y2="682.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="64.00" y="714.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="start" class="">每个圆点对应一条云端记录；连线只帮助阅读，不表示额外观测。</text>
+<text x="64.00" y="744.00" font-size="17" font-weight="400" fill="#60717b" text-anchor="start" class="">这是原始 batch loss，不是验证损失；短训练轨迹不能独立证明泛化或收益提升。</text>
+<text x="64.00" y="774.00" font-size="14" font-weight="400" fill="#60717b" text-anchor="start" class="">来源：curves/training.csv · curves/source.json</text>
+</svg>

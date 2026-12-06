@@ -1,0 +1,638 @@
+[
+  {
+    "action": "{\"action\": \"evaluate\", \"expression\": \"close / mean(close, 10) - 1\"}",
+    "attempts": 1,
+    "observation": {
+      "feedback": {
+        "valid": true,
+        "net_active": -0.16532568209129805,
+        "strategy_net": -0.04832326981489676,
+        "benchmark_net": 0.11700241227640129,
+        "coverage": 1.0,
+        "turnover": 5.197082150310214,
+        "benchmark_turnover": 2.5777684417894022,
+        "cost": 0.004599920200090505,
+        "benchmark_cost": 0.0026648521642594447,
+        "cost_bps": 10.0,
+        "periods": [
+          {
+            "ordinal": 1,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": -0.20525561812535165,
+            "strategy_turnover": 0.9990009990009991,
+            "strategy_cost": 0.0009990009990008542,
+            "benchmark_net": -0.06180765439484681,
+            "benchmark_turnover": 0.9990009990009989,
+            "benchmark_cost": 0.0009990009990008542
+          },
+          {
+            "ordinal": 2,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.08390810608777288,
+            "strategy_turnover": 1.5990405756546073,
+            "strategy_cost": 0.00159904057565452,
+            "benchmark_net": 0.021199192952773727,
+            "benchmark_turnover": 0.34067268419472335,
+            "benchmark_cost": 0.00034067268419479824
+          },
+          {
+            "ordinal": 3,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 1,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.10476401472846386,
+            "strategy_turnover": 2.599040575654607,
+            "strategy_cost": 0.002704910460267598,
+            "benchmark_net": 0.1658743905366573,
+            "benchmark_turnover": 1.23809475859368,
+            "benchmark_cost": 0.001405136190562337
+          }
+        ],
+        "errors": [],
+        "diagnostics": {
+          "raw_observations": 180,
+          "missing_or_invalid_raw": 0,
+          "one_price": 1,
+          "zero_volume": 0
+        },
+        "method": {
+          "execution": "adjusted_open_reference_only_not_fill_simulation",
+          "schedule": "weekly_close_next_session_open_to_next_weekly_entry",
+          "pool": "main_board_complete_positive_20_session_amount_and_volume_top_liquidity",
+          "ranking": "descending_finite_factor_with_symbol_tie_break_across_current_pool",
+          "benchmark": "same_pool_equal_weight",
+          "cost": "self_financing_buys_and_sells_with_drift_and_boundary_liquidation",
+          "turnover": "sum_gross_traded_notional_divided_by_pretrade_equity",
+          "missing_valuation": "invalidate_entire_interval_without_reselection",
+          "raw_diagnostics": "pool_entry_and_exit_observations_no_fill_claim"
+        }
+      },
+      "id": "E1",
+      "remaining_evaluations": 5,
+      "done": false
+    }
+  },
+  {
+    "action": "{\"action\": \"evaluate\", \"expression\": \"rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5))\"}",
+    "attempts": 2,
+    "observation": {
+      "feedback": {
+        "valid": true,
+        "net_active": -0.01312388435142231,
+        "strategy_net": 0.10387852792497898,
+        "benchmark_net": 0.11700241227640129,
+        "coverage": 1.0,
+        "turnover": 5.9950049950049955,
+        "benchmark_turnover": 2.5777684417894022,
+        "cost": 0.005769601488533877,
+        "benchmark_cost": 0.0026648521642594447,
+        "cost_bps": 10.0,
+        "periods": [
+          {
+            "ordinal": 1,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": -0.1166413660046175,
+            "strategy_turnover": 0.9990009990009991,
+            "strategy_cost": 0.0009990009990008542,
+            "benchmark_net": -0.06180765439484681,
+            "benchmark_turnover": 0.9990009990009989,
+            "benchmark_cost": 0.0009990009990008542
+          },
+          {
+            "ordinal": 2,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.07689292540157977,
+            "strategy_turnover": 1.9980019980019983,
+            "strategy_cost": 0.0019980019980019303,
+            "benchmark_net": 0.021199192952773727,
+            "benchmark_turnover": 0.34067268419472335,
+            "benchmark_cost": 0.00034067268419479824
+          },
+          {
+            "ordinal": 3,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 1,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.16041064368267643,
+            "strategy_turnover": 2.998001998001998,
+            "strategy_cost": 0.0031595742139005067,
+            "benchmark_net": 0.1658743905366573,
+            "benchmark_turnover": 1.23809475859368,
+            "benchmark_cost": 0.001405136190562337
+          }
+        ],
+        "errors": [],
+        "diagnostics": {
+          "raw_observations": 180,
+          "missing_or_invalid_raw": 0,
+          "one_price": 1,
+          "zero_volume": 0
+        },
+        "method": {
+          "execution": "adjusted_open_reference_only_not_fill_simulation",
+          "schedule": "weekly_close_next_session_open_to_next_weekly_entry",
+          "pool": "main_board_complete_positive_20_session_amount_and_volume_top_liquidity",
+          "ranking": "descending_finite_factor_with_symbol_tie_break_across_current_pool",
+          "benchmark": "same_pool_equal_weight",
+          "cost": "self_financing_buys_and_sells_with_drift_and_boundary_liquidation",
+          "turnover": "sum_gross_traded_notional_divided_by_pretrade_equity",
+          "missing_valuation": "invalidate_entire_interval_without_reselection",
+          "raw_diagnostics": "pool_entry_and_exit_observations_no_fill_claim"
+        }
+      },
+      "id": "E2",
+      "remaining_evaluations": 4,
+      "done": false
+    }
+  },
+  {
+    "action": "{\"action\": \"evaluate\", \"expression\": \"rank((rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5)))) - rank(close / lag(close, 1))\"}",
+    "attempts": 3,
+    "observation": {
+      "feedback": {
+        "valid": true,
+        "net_active": 0.07817415754505874,
+        "strategy_net": 0.19517656982146003,
+        "benchmark_net": 0.11700241227640129,
+        "coverage": 1.0,
+        "turnover": 5.600335355636158,
+        "benchmark_turnover": 2.5777684417894022,
+        "cost": 0.005770305555101845,
+        "benchmark_cost": 0.0026648521642594447,
+        "cost_bps": 10.0,
+        "periods": [
+          {
+            "ordinal": 1,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": -0.04884504823366276,
+            "strategy_turnover": 0.9990009990009991,
+            "strategy_cost": 0.0009990009990008542,
+            "benchmark_net": -0.06180765439484681,
+            "benchmark_turnover": 0.9990009990009989,
+            "benchmark_cost": 0.0009990009990008542
+          },
+          {
+            "ordinal": 2,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.07866968015373677,
+            "strategy_turnover": 1.60333235863316,
+            "strategy_cost": 0.0016033323586330805,
+            "benchmark_net": 0.021199192952773727,
+            "benchmark_turnover": 0.34067268419472335,
+            "benchmark_cost": 0.00034067268419479824
+          },
+          {
+            "ordinal": 3,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 1,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.16490987265855028,
+            "strategy_turnover": 2.9980019980019983,
+            "strategy_cost": 0.003164077946609089,
+            "benchmark_net": 0.1658743905366573,
+            "benchmark_turnover": 1.23809475859368,
+            "benchmark_cost": 0.001405136190562337
+          }
+        ],
+        "errors": [],
+        "diagnostics": {
+          "raw_observations": 180,
+          "missing_or_invalid_raw": 0,
+          "one_price": 1,
+          "zero_volume": 0
+        },
+        "method": {
+          "execution": "adjusted_open_reference_only_not_fill_simulation",
+          "schedule": "weekly_close_next_session_open_to_next_weekly_entry",
+          "pool": "main_board_complete_positive_20_session_amount_and_volume_top_liquidity",
+          "ranking": "descending_finite_factor_with_symbol_tie_break_across_current_pool",
+          "benchmark": "same_pool_equal_weight",
+          "cost": "self_financing_buys_and_sells_with_drift_and_boundary_liquidation",
+          "turnover": "sum_gross_traded_notional_divided_by_pretrade_equity",
+          "missing_valuation": "invalidate_entire_interval_without_reselection",
+          "raw_diagnostics": "pool_entry_and_exit_observations_no_fill_claim"
+        }
+      },
+      "id": "E3",
+      "remaining_evaluations": 3,
+      "done": false
+    }
+  },
+  {
+    "action": "{\"action\": \"evaluate\", \"expression\": \"rank((rank((rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5)))) - rank(close / lag(close, 1)))) + rank(amount / mean(amount, 5))\"}",
+    "attempts": 4,
+    "observation": {
+      "feedback": {
+        "valid": true,
+        "net_active": 0.07680208476312567,
+        "strategy_net": 0.19380449703952696,
+        "benchmark_net": 0.11700241227640129,
+        "coverage": 1.0,
+        "turnover": 5.6001198445631015,
+        "benchmark_turnover": 2.5777684417894022,
+        "cost": 0.005860069777005868,
+        "benchmark_cost": 0.0026648521642594447,
+        "cost_bps": 10.0,
+        "periods": [
+          {
+            "ordinal": 1,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": -0.016230199489136066,
+            "strategy_turnover": 0.9990009990009991,
+            "strategy_cost": 0.0009990009990008542,
+            "benchmark_net": -0.06180765439484681,
+            "benchmark_turnover": 0.9990009990009989,
+            "benchmark_cost": 0.0009990009990008542
+          },
+          {
+            "ordinal": 2,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.07824327831620836,
+            "strategy_turnover": 1.9980019980019983,
+            "strategy_cost": 0.0019980019980019303,
+            "benchmark_net": 0.021199192952773727,
+            "benchmark_turnover": 0.34067268419472335,
+            "benchmark_cost": 0.00034067268419479824
+          },
+          {
+            "ordinal": 3,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 1,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.12544160112260871,
+            "strategy_turnover": 2.6031168475601034,
+            "strategy_cost": 0.0027296850168518835,
+            "benchmark_net": 0.1658743905366573,
+            "benchmark_turnover": 1.23809475859368,
+            "benchmark_cost": 0.001405136190562337
+          }
+        ],
+        "errors": [],
+        "diagnostics": {
+          "raw_observations": 180,
+          "missing_or_invalid_raw": 0,
+          "one_price": 1,
+          "zero_volume": 0
+        },
+        "method": {
+          "execution": "adjusted_open_reference_only_not_fill_simulation",
+          "schedule": "weekly_close_next_session_open_to_next_weekly_entry",
+          "pool": "main_board_complete_positive_20_session_amount_and_volume_top_liquidity",
+          "ranking": "descending_finite_factor_with_symbol_tie_break_across_current_pool",
+          "benchmark": "same_pool_equal_weight",
+          "cost": "self_financing_buys_and_sells_with_drift_and_boundary_liquidation",
+          "turnover": "sum_gross_traded_notional_divided_by_pretrade_equity",
+          "missing_valuation": "invalidate_entire_interval_without_reselection",
+          "raw_diagnostics": "pool_entry_and_exit_observations_no_fill_claim"
+        }
+      },
+      "id": "E4",
+      "remaining_evaluations": 2,
+      "done": false
+    }
+  },
+  {
+    "action": "{\"action\": \"evaluate\", \"expression\": \"mean((rank((rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5)))) - rank(close / lag(close, 1))), 2)\"}",
+    "attempts": 5,
+    "observation": {
+      "feedback": {
+        "valid": true,
+        "net_active": 0.14033050856960472,
+        "strategy_net": 0.257332920846006,
+        "benchmark_net": 0.11700241227640129,
+        "coverage": 1.0,
+        "turnover": 5.9950049950049955,
+        "benchmark_turnover": 2.5777684417894022,
+        "cost": 0.006163704898409991,
+        "benchmark_cost": 0.0026648521642594447,
+        "cost_bps": 10.0,
+        "periods": [
+          {
+            "ordinal": 1,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": -0.05800085816700229,
+            "strategy_turnover": 0.9990009990009991,
+            "strategy_cost": 0.0009990009990008542,
+            "benchmark_net": -0.06180765439484681,
+            "benchmark_turnover": 0.9990009990009989,
+            "benchmark_cost": 0.0009990009990008542
+          },
+          {
+            "ordinal": 2,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.07538325981359684,
+            "strategy_turnover": 1.998001998001998,
+            "strategy_cost": 0.0019980019980019303,
+            "benchmark_net": 0.021199192952773727,
+            "benchmark_turnover": 0.34067268419472335,
+            "benchmark_cost": 0.00034067268419479824
+          },
+          {
+            "ordinal": 3,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 1,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.2411849704736866,
+            "strategy_turnover": 2.998001998001998,
+            "strategy_cost": 0.0032404293958734898,
+            "benchmark_net": 0.1658743905366573,
+            "benchmark_turnover": 1.23809475859368,
+            "benchmark_cost": 0.001405136190562337
+          }
+        ],
+        "errors": [],
+        "diagnostics": {
+          "raw_observations": 180,
+          "missing_or_invalid_raw": 0,
+          "one_price": 1,
+          "zero_volume": 0
+        },
+        "method": {
+          "execution": "adjusted_open_reference_only_not_fill_simulation",
+          "schedule": "weekly_close_next_session_open_to_next_weekly_entry",
+          "pool": "main_board_complete_positive_20_session_amount_and_volume_top_liquidity",
+          "ranking": "descending_finite_factor_with_symbol_tie_break_across_current_pool",
+          "benchmark": "same_pool_equal_weight",
+          "cost": "self_financing_buys_and_sells_with_drift_and_boundary_liquidation",
+          "turnover": "sum_gross_traded_notional_divided_by_pretrade_equity",
+          "missing_valuation": "invalidate_entire_interval_without_reselection",
+          "raw_diagnostics": "pool_entry_and_exit_observations_no_fill_claim"
+        }
+      },
+      "id": "E5",
+      "remaining_evaluations": 1,
+      "done": false
+    }
+  },
+  {
+    "action": "{\"action\": \"evaluate\", \"expression\": \"rank((mean((rank((rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5)))) - rank(close / lag(close, 1))), 2))) + rank(amount / mean(amount, 5))\"}",
+    "attempts": 6,
+    "observation": {
+      "feedback": {
+        "valid": true,
+        "net_active": 0.07528768366494254,
+        "strategy_net": 0.19229009594134383,
+        "benchmark_net": 0.11700241227640129,
+        "coverage": 1.0,
+        "turnover": 5.9950049950049955,
+        "benchmark_turnover": 2.5777684417894022,
+        "cost": 0.00628047048045686,
+        "benchmark_cost": 0.0026648521642594447,
+        "cost_bps": 10.0,
+        "periods": [
+          {
+            "ordinal": 1,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": -0.014140191097824273,
+            "strategy_turnover": 0.9990009990009991,
+            "strategy_cost": 0.0009990009990008542,
+            "benchmark_net": -0.06180765439484681,
+            "benchmark_turnover": 0.9990009990009989,
+            "benchmark_cost": 0.0009990009990008542
+          },
+          {
+            "ordinal": 2,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 0,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.07538325981359661,
+            "strategy_turnover": 1.998001998001998,
+            "strategy_cost": 0.0019980019980019303,
+            "benchmark_net": 0.021199192952773727,
+            "benchmark_turnover": 0.34067268419472335,
+            "benchmark_cost": 0.00034067268419479824
+          },
+          {
+            "ordinal": 3,
+            "coverage": 1.0,
+            "pool_count": 30,
+            "errors": [],
+            "diagnostics": {
+              "raw_observations": 60,
+              "missing_or_invalid_raw": 0,
+              "one_price": 1,
+              "zero_volume": 0
+            },
+            "missing_valuations": 0,
+            "strategy_net": 0.12461404473023774,
+            "strategy_turnover": 2.9980019980019987,
+            "strategy_cost": 0.0031237417825166836,
+            "benchmark_net": 0.1658743905366573,
+            "benchmark_turnover": 1.23809475859368,
+            "benchmark_cost": 0.001405136190562337
+          }
+        ],
+        "errors": [],
+        "diagnostics": {
+          "raw_observations": 180,
+          "missing_or_invalid_raw": 0,
+          "one_price": 1,
+          "zero_volume": 0
+        },
+        "method": {
+          "execution": "adjusted_open_reference_only_not_fill_simulation",
+          "schedule": "weekly_close_next_session_open_to_next_weekly_entry",
+          "pool": "main_board_complete_positive_20_session_amount_and_volume_top_liquidity",
+          "ranking": "descending_finite_factor_with_symbol_tie_break_across_current_pool",
+          "benchmark": "same_pool_equal_weight",
+          "cost": "self_financing_buys_and_sells_with_drift_and_boundary_liquidation",
+          "turnover": "sum_gross_traded_notional_divided_by_pretrade_equity",
+          "missing_valuation": "invalidate_entire_interval_without_reselection",
+          "raw_diagnostics": "pool_entry_and_exit_observations_no_fill_claim"
+        }
+      },
+      "id": "E6",
+      "remaining_evaluations": 0,
+      "done": false,
+      "phase": "submit_only",
+      "eligible": [
+        {
+          "id": "E1",
+          "expression": "close / mean(close, 10) - 1",
+          "feedback_net_active": -0.16532568209129805
+        },
+        {
+          "id": "E2",
+          "expression": "rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5))",
+          "feedback_net_active": -0.01312388435142231
+        },
+        {
+          "id": "E3",
+          "expression": "rank((rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5)))) - rank(close / lag(close, 1))",
+          "feedback_net_active": 0.07817415754505874
+        },
+        {
+          "id": "E4",
+          "expression": "rank((rank((rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5)))) - rank(close / lag(close, 1)))) + rank(amount / mean(amount, 5))",
+          "feedback_net_active": 0.07680208476312567
+        },
+        {
+          "id": "E5",
+          "expression": "mean((rank((rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5)))) - rank(close / lag(close, 1))), 2)",
+          "feedback_net_active": 0.14033050856960472
+        },
+        {
+          "id": "E6",
+          "expression": "rank((mean((rank((rank((close / mean(close, 10) - 1)) + rank(amount / mean(amount, 5)))) - rank(close / lag(close, 1))), 2))) + rank(amount / mean(amount, 5))",
+          "feedback_net_active": 0.07528768366494254
+        }
+      ],
+      "instruction": "Evaluation is closed. Submit one listed ID. Output one JSON object only.",
+      "submit_format": {
+        "action": "submit",
+        "id": "<candidate ID>"
+      }
+    }
+  },
+  {
+    "action": "{\"action\": \"submit\", \"id\": \"E5\"}",
+    "attempts": 6,
+    "observation": {
+      "submitted": "E5",
+      "remaining_evaluations": 0,
+      "done": true,
+      "status": "submitted"
+    }
+  }
+]

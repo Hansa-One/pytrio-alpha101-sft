@@ -101,6 +101,8 @@ datum = trio.Datum(
 
 ### 先预检，再决定是否训练
 
+要让 27B 学会写公式，你不必先去租一台 GPU 服务器。我们用 PyTRIO 的弹性训练 API，样本在本地整理，模型在远端更新。先在本地看看这一轮要处理多少 token。
+
 沿用第 1 节的虚拟环境。以下命令只准备分词器和训练数据，不创建远端训练客户端。对照上表检查批数、输入量、监督位置。
 
 ```sh
@@ -109,7 +111,15 @@ python prepare_tokenizer.py
 python -m quant_tutorial.train_epoch --output work/sft-check
 ```
 
-**下面的命令会计费。** 通过环境注入 `PYTRIO_API_KEY`、`SWANLAB_API_KEY`、`SWANLAB_PROJ_NAME`，输出目录必须尚不存在。只想复核原文数字，跳过这一步。
+预检结束后，找一下 `input_tokens`。我们这批 288 条样本分成 18 步，合计 64,407 个输入 token。按 [PyTRIO 价目表](https://pytrio.com/home/pricing)里 Qwen3.8-27B 的 `TRAIN/M Token` 单价，可以先给自己算笔账：
+
+```text
+64,407 ÷ 1,000,000 × 18.53 元 ≈ 1.19 元
+```
+
+这是按全部输入 token 估算的一轮 LoRA 训练费，不是实扣账单。别拿 4,224 个监督位置来算，也别把后面的模型采样和盲测算进这 1.19 元。换了模型或样本量，就用预检输出和当时的单价重算。
+
+**准备好就可以开训了。** 接下来这条命令会训练 18 步，并在训练后额外采样 16 次做开发评估，训练和采样都计费。通过环境注入 `PYTRIO_API_KEY`、`SWANLAB_API_KEY`、`SWANLAB_PROJ_NAME`，输出目录必须尚不存在。
 
 ```sh
 python -m quant_tutorial.train_epoch --output work/my-epoch1 --execute

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="chart-title chart-desc" xml:lang="zh-CN">
+<title id="chart-title">监督从哪里开始？把输入与目标错开一位</title>
+<desc id="chart-desc">提示和答案一起进入模型。损失由预测目标决定，只有答案 JSON 与结束符参与。</desc>
+<metadata>[{&quot;path&quot;: &quot;examples/alpha-sft-27b-e1-run/config.json&quot;, &quot;sha256&quot;: &quot;62812a7b6c8b6dd8b285dc93fcdb1d04e51aca3c3ada91459906ed4e0ca5d5a2&quot;}]</metadata>
+<style>text{font-family:sans-serif;font-variant-numeric:tabular-nums}.tick{fill:#60717b;font-size:17px}.note{fill:#60717b;font-size:17px}</style>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" fill="#fffefa"><title></title></rect>
+<line x1="64.00" y1="40.00" x2="108.00" y2="40.00" stroke="#137e87" stroke-width="4" stroke-dasharray=""/>
+<text x="64.00" y="88.00" font-size="34" font-weight="700" fill="#22333d" text-anchor="start" class="">监督从哪里开始？把输入与目标错开一位</text>
+<text x="1136.00" y="49.00" font-size="20" font-weight="700" fill="#137e87" text-anchor="end" class="">01   /   TRAIN</text>
+<text x="64.00" y="132.00" font-size="23" font-weight="400" fill="#60717b" text-anchor="start" class="">提示和答案一起进入模型。损失由预测目标决定，只有答案 JSON 与结束符参与。</text>
+<rect x="64.00" y="193.00" width="284.00" height="108.00" fill="#edf1f6"><title></title></rect>
+<rect x="64.00" y="193.00" width="5.00" height="108.00" fill="#59718d"><title></title></rect>
+<text x="206.00" y="236.00" font-size="25" font-weight="700" fill="#59718d" text-anchor="middle" class="">语言规则 + 研究意图</text>
+<text x="206.00" y="274.00" font-size="20" font-weight="400" fill="#22333d" text-anchor="middle" class="">编码为 prompt</text>
+<rect x="458.00" y="193.00" width="284.00" height="108.00" fill="#e5f3f1"><title></title></rect>
+<rect x="458.00" y="193.00" width="5.00" height="108.00" fill="#137e87"><title></title></rect>
+<text x="600.00" y="236.00" font-size="25" font-weight="700" fill="#137e87" text-anchor="middle" class="">示范公式 + EOS</text>
+<text x="600.00" y="274.00" font-size="20" font-weight="400" fill="#22333d" text-anchor="middle" class="">编码为 target</text>
+<rect x="852.00" y="193.00" width="284.00" height="108.00" fill="#e5f3f1"><title></title></rect>
+<rect x="852.00" y="193.00" width="5.00" height="108.00" fill="#137e87"><title></title></rect>
+<text x="994.00" y="236.00" font-size="25" font-weight="700" fill="#137e87" text-anchor="middle" class="">拼接并错开一位</text>
+<text x="994.00" y="274.00" font-size="20" font-weight="400" fill="#22333d" text-anchor="middle" class="">auto_shift = False</text>
+<line x1="348.00" y1="247.00" x2="452.00" y2="247.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="452.00" y1="247.00" x2="440.00" y2="254.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="452.00" y1="247.00" x2="440.00" y2="240.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="742.00" y1="247.00" x2="846.00" y2="247.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="846.00" y1="247.00" x2="834.00" y2="254.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="846.00" y1="247.00" x2="834.00" y2="240.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="994.00" y1="301.00" x2="994.00" y2="356.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="994.00" y1="356.00" x2="987.00" y2="344.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="994.00" y1="356.00" x2="1001.00" y2="344.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<text x="64.00" y="399.00" font-size="23" font-weight="600" fill="#22333d" text-anchor="start" class="">输入位置</text>
+<text x="64.00" y="463.00" font-size="23" font-weight="600" fill="#22333d" text-anchor="start" class="">预测目标</text>
+<text x="64.00" y="527.00" font-size="23" font-weight="600" fill="#22333d" text-anchor="start" class="">损失权重</text>
+<rect x="192.00" y="361.00" width="132.00" height="180.00" fill="#edf1f6"><title></title></rect>
+<text x="258.00" y="397.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">提示 1</text>
+<text x="258.00" y="461.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">提示 2</text>
+<text x="258.00" y="526.00" font-size="26" font-weight="600" fill="#59718d" text-anchor="middle" class="">0</text>
+<rect x="327.00" y="361.00" width="132.00" height="180.00" fill="#edf1f6"><title></title></rect>
+<text x="393.00" y="397.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">…</text>
+<text x="393.00" y="461.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">…</text>
+<text x="393.00" y="526.00" font-size="26" font-weight="600" fill="#59718d" text-anchor="middle" class="">0</text>
+<rect x="462.00" y="361.00" width="132.00" height="180.00" fill="#edf1f6"><title></title></rect>
+<text x="528.00" y="397.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">提示倒数第二位</text>
+<text x="528.00" y="461.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">提示最后一位</text>
+<text x="528.00" y="526.00" font-size="26" font-weight="600" fill="#59718d" text-anchor="middle" class="">0</text>
+<rect x="597.00" y="361.00" width="132.00" height="180.00" fill="#e5f3f1"><title></title></rect>
+<text x="663.00" y="397.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">提示最后一位</text>
+<text x="663.00" y="461.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">答案 1</text>
+<text x="663.00" y="526.00" font-size="26" font-weight="600" fill="#137e87" text-anchor="middle" class="">1</text>
+<rect x="732.00" y="361.00" width="132.00" height="180.00" fill="#e5f3f1"><title></title></rect>
+<text x="798.00" y="397.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">答案 1</text>
+<text x="798.00" y="461.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">答案 2</text>
+<text x="798.00" y="526.00" font-size="26" font-weight="600" fill="#137e87" text-anchor="middle" class="">1</text>
+<rect x="867.00" y="361.00" width="132.00" height="180.00" fill="#e5f3f1"><title></title></rect>
+<text x="933.00" y="397.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">…</text>
+<text x="933.00" y="461.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">…</text>
+<text x="933.00" y="526.00" font-size="26" font-weight="600" fill="#137e87" text-anchor="middle" class="">1</text>
+<rect x="1002.00" y="361.00" width="132.00" height="180.00" fill="#e5f3f1"><title></title></rect>
+<text x="1068.00" y="397.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">答案最后一位</text>
+<text x="1068.00" y="461.00" font-size="18" font-weight="400" fill="#22333d" text-anchor="middle" class="">EOS</text>
+<text x="1068.00" y="526.00" font-size="26" font-weight="600" fill="#137e87" text-anchor="middle" class="">1</text>
+<line x1="595.00" y1="353.00" x2="595.00" y2="558.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<line x1="595.00" y1="559.00" x2="595.00" y2="593.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<line x1="595.00" y1="593.00" x2="588.00" y2="581.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<line x1="595.00" y1="593.00" x2="602.00" y2="581.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<text x="595.00" y="627.00" font-size="24" font-weight="600" fill="#a56b25" text-anchor="middle" class="">从 len(prompt) − 1 开始监督：这里预测第一个答案 token</text>
+<line x1="64.00" y1="675.00" x2="1136.00" y2="675.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="64.00" y="719.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="start" class="">位置示意，不代表真实序列长度。16 条样本合成一批，反向传播后执行一次 Adam 更新。</text>
+<text x="64.00" y="765.00" font-size="16" font-weight="400" fill="#60717b" text-anchor="start" class="">来源：reproduce/alpha101_sft/examples/alpha-sft-27b-e1-run/config.json</text>
+</svg>

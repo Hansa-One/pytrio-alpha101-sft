@@ -66,6 +66,8 @@ done
 
 ## 3. 把一条答案变成 PyTRIO 的训练数据
 
+![将提示与答案错开一位，最后一个提示位置预测答案的第一个 token](figures/sft_flow.svg)
+
 训练目标很窄：读懂提示后输出正确的 JSON。我们把提示和答案拼在一起，给提示部分的预测位置置零权重。下面是 [`train_epoch.py`](quant_tutorial/train_epoch.py) 里的关键逻辑，`target` 包含答案末尾的 EOS：
 
 ```python
@@ -117,6 +119,8 @@ python -m quant_tutorial.train_epoch --output work/my-epoch1 --execute
 
 ## 4. 把剩下五道错题找出来
 
+![每族 24 题，均值排名多答对 15 题，波动排名差少答对 5 题](figures/family_scores.svg)
+
 五个错误全出在同一族：“今日与历史波动排名之差”。看 `08df439e399779ee8f70`，这是微调后的完整回答：
 
 ```json
@@ -126,6 +130,8 @@ python -m quant_tutorial.train_epoch --output work/my-epoch1 --execute
 JSON 完全合法，内部的问号和未闭合括号却让公式无法编译。只检查 JSON，这题就会被误判为成功。
 
 去掉围栏后，开篇那类“相对历史均值的倍数再排名”从 9/24 提升到 24/24，波动排名差却从 24/24 降到 19/24，另外四族均为 24/24。总分净增 10 题，具体是**一族多答对 15 题，另一族少答对 5 题**。如果下一轮要补样本，我会先处理嵌套的波动率表达式，再另留一组新题。本文已经公开这些错例，调过模型后再考原题就不能称为新盲测。
+
+图表复算：在本篇目录运行 `python3 plot_results.py` 可重绘训练曲线、盲测总分和秋季回测图。监督位置图和分族成绩图在[总集篇复现包](https://github.com/Hansa-One/pytrio-factor-agent/releases/latest)的根目录用 `python3 plot_series.py` 重绘。
 
 ## 5. 写对了，能直接拿来选股吗？
 

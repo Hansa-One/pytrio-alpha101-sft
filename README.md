@@ -1,6 +1,6 @@
 # 第一篇｜27B 交了 144 份答卷，只有 33 份能直接用。先别急着微调
 
-[总集篇：从写公式到自主优化因子](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md) · **第一篇：写对公式** · [第二篇：根据回测修改](https://github.com/Hansa-One/pytrio-feedback-rl#readme) · [第三篇：判断是否换式](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/PART_3_REVISION_TRAIN.md)
+[总集篇：从写公式到自主优化因子](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md) · **第一篇：写对公式** · [第二篇：根据回测修改](https://github.com/Hansa-One/pytrio-feedback-rl#readme) · [第三篇：教 AI 学你的取舍](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/PART_3_REVISION_TRAIN.md)
 
 给你一个有点离谱的开局：我们请 27B 做了 144 道因子题，能直接拿来用的只有 33 份。
 
@@ -119,7 +119,7 @@ python -m quant_tutorial.train_epoch --output work/sft-check
 
 这是单算训练的估价。接下来这条命令还会自动让模型答 16 道开发题，合起来约 **1.22 元**。训练量按 64,407 个输入位置估算，别只算有监督的 4,224 个位置。
 
-按 [PyTRIO 公开标价](https://pytrio.com/home/pricing)和归档用量估算，第一篇约 1.22 元，第二篇约 0.07 元，第三篇新版约 0.53 元，**三篇主线约 1.82 元**。再加第一篇双模型盲测、第二篇四种子配对评测及第三篇扩展评测，合计约 **2.30 元**。非实扣账单，不包括旧版训练和额外试跑。[看费用明细](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md#三篇一起跑怎么算钱)
+按 [PyTRIO 标价](https://pytrio.com/home/pricing)和本次用量估算，从第一篇到训练一份自己的偏好模型约 **1.63 元**。加上前两篇可选配对评测、再训练另一种风格，约 **2.38 元**。非实扣账单。[逐项核算](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md#三篇一起跑怎么算钱)
 
 **准备好就可以开训了。** 接下来这条命令会训练 18 步，并在训练后额外采样 16 次做开发评估，训练和采样都计费。通过环境注入 `PYTRIO_API_KEY`、`SWANLAB_API_KEY`、`SWANLAB_PROJ_NAME`，输出目录必须尚不存在。
 
